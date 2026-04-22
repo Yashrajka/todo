@@ -43,3 +43,8 @@ http://127.0.0.1:5000
 ```
 
 The SQLite database is created automatically when the app starts.
+
+## Contributors
+
+- [Yashrajka](https://github.com/Yashrajka)
+- [yashraj7774](https://github.com/yashraj7774)
